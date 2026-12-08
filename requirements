@@ -1,0 +1,2 @@
+파란색 박스 안의 <strong>Get started by creating a new file</strong> 문구에서 파란색 링크인 <strong>creating a new file</strong>을 클릭합니다[cite: 1]. 상단의 파일명 입력 칸(<code>Name your file...</code>)에 <code>requirements.txt</code>를 입력하고, 아래 본문에 아래 3줄을 복사해 붙여넣은 뒤 우측 상단 초록색 <strong>Commit changes...</strong> 버튼과 팝업창의 <strong>Commit changes</strong>를 차례대로 누릅니다.
+<pre><code>streamlit
