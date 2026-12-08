@@ -52,7 +52,7 @@ PERSONAS = [
 
 # DB 함수: 메시지 불러오기 & 저장하기
 def load_messages():
-    res = supabase.table("chat_messages").select("*").order("id", desc=False).limit(50).execute()
+    res = supabase.table("chat_messages").select("*").order("id").limit(50).execute()
     return res.data
 
 def save_message(sender: str, role: str, content: str):
